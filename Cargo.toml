@@ -1,0 +1,15 @@
+[package]
+name = "at-uid-check"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+authors = ["Daniel Undeutsch"]
+description = "Dependency-free, no_std-compatible validation of Austrian VAT identification numbers (UID / ATU)"
+license = "MIT"
+repository = "https://github.com/danielundeutsch/at-uid-check"
+readme = "README.md"
+keywords = ["austria", "uid", "vat", "umsatzsteuer", "checksum"]
+categories = ["data-structures", "no-std"]
+include = ["Cargo.toml", "README.md", "LICENSE", "src/**/*.rs", "tests/**/*.rs"]
+
+[dependencies]
